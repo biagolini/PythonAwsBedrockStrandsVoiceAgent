@@ -1,0 +1,2 @@
+strands-agents[bidi,bidi-io]
+boto3
