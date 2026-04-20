@@ -46,6 +46,9 @@ async def main():
     system_prompt = SYSTEM_PROMPT + language_instruction
     greeting = GREETINGS[lang]
 
+    # BidiNovaSonicModel defaults to amazon.nova-2-sonic-v1:0
+    # Docs: https://strandsagents.com/docs/user-guide/concepts/bidirectional-streaming/quickstart/
+    # AWS:  https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-integrations.html
     model = BidiNovaSonicModel(region=AWS_REGION)
 
     agent = BidiAgent(
